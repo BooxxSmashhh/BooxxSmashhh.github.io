@@ -1,10 +1,78 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BooxxSmashhh</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0d1117;
+      color: #c9d1d9;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 40px;
+      max-width: 500px;
+      width: 90%;
+      text-align: center;
+    }
+    .avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: #238636;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      margin: 0 auto 20px;
+    }
+    h1 { color: #e6edf3; font-size: 24px; margin-bottom: 8px; }
+    .bio { color: #8b949e; margin-bottom: 24px; }
+    .skills { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 24px; }
+    .skill {
+      background: #21262d;
+      border: 1px solid #30363d;
+      border-radius: 20px;
+      padding: 4px 12px;
+      font-size: 13px;
+      color: #58a6ff;
+    }
+    .links { display: flex; gap: 12px; justify-content: center; }
+    .links a {
+      color: #58a6ff;
+      text-decoration: none;
+      padding: 8px 16px;
+      border: 1px solid #58a6ff;
+      border-radius: 6px;
+      font-size: 14px;
+      transition: background 0.2s;
+    }
+    .links a:hover { background: #1f6feb33; }
+  </style>
 </head>
 <body>
-  <h1>My website</h1>
+  <div class="card">
+    <div class="avatar">👾</div>
+    <h1>BooxxSmashhh</h1>
+    <p class="bio">Developer & tech enthusiast</p>
+    <div class="skills">
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">GitHub</span>
+    </div>
+    <div class="links">
+      <a href="https://github.com/BooxxSmashhh">GitHub</a>
+    </div>
+  </div>
 </body>
 </html>
